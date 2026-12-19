@@ -183,4 +183,4 @@ FU6 퓨즈를 제거한 상태의 근접 사진:
 
 **[Google Drive 폴더를 열려면 여기를 클릭하십시오](https://drive.google.com/drive/folders/1yIsKV0Ez4vL3xuzYP01oauqGa7uJhQD5?usp=sharing)**
 
-## **Bugra**
+## **Buğra**

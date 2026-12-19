@@ -183,4 +183,4 @@ To sprawdzenie należy wykonać także przy odłączonym zasilaniu, testując ci
 
 **[Kliknij tutaj, aby otworzyć folder Google Drive](https://drive.google.com/drive/folders/1yIsKV0Ez4vL3xuzYP01oauqGa7uJhQD5?usp=sharing)**
 
-## **Bugra**
+## **Buğra**

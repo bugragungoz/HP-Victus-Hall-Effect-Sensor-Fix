@@ -181,4 +181,4 @@ Ce contrôle doit aussi être fait carte hors tension : un test de continuité e
 
 **[Cliquez ici pour le dossier Google Drive](https://drive.google.com/drive/folders/1yIsKV0Ez4vL3xuzYP01oauqGa7uJhQD5?usp=sharing)**
 
-## **Bugra**
+## **Buğra**

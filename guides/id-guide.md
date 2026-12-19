@@ -181,4 +181,4 @@ Pemeriksaan ini juga perlu dilakukan saat papan tidak bertegangan, dengan uji ko
 
 **[Klik di sini untuk folder Google Drive](https://drive.google.com/drive/folders/1yIsKV0Ez4vL3xuzYP01oauqGa7uJhQD5?usp=sharing)**
 
-## **Bugra**
+## **Buğra**

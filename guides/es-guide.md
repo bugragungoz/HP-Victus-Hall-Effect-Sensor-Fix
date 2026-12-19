@@ -181,4 +181,4 @@ Esta comprobación también debe hacerse con la placa sin alimentación: con una
 
 **[Haz clic aquí para abrir la carpeta de Google Drive](https://drive.google.com/drive/folders/1yIsKV0Ez4vL3xuzYP01oauqGa7uJhQD5?usp=sharing)**
 
-## **Bugra**
+## **Buğra**

@@ -183,4 +183,4 @@ Questa verifica va fatta anche a scheda non alimentata, controllando la continui
 
 **[Clicca qui per la cartella Google Drive](https://drive.google.com/drive/folders/1yIsKV0Ez4vL3xuzYP01oauqGa7uJhQD5?usp=sharing)**
 
-## **Bugra**
+## **Buğra**
