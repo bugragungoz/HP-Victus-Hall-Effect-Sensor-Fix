@@ -7,7 +7,7 @@ description: Diagnosis dan perbaikan sensor efek Hall (Toshiba TCS40DLR, LA8) da
 ---
 <div align="center">
   <h1>HP Victus 16: Kerusakan Sensor Efek Hall dan Solusinya</h1>
-  <p><b>Buğra Güngöz</b><br><i>EEE</i></p>
+  <p><b>Buğra Güngöz</b><br><i>EEE</i><br><small>Pertama terbit: 21 Mei 2026 · Pembaruan terakhir: Desember 2026</small></p>
 </div>
 
 **Penggunaan:** Boleh dikutip selama sumbernya dicantumkan; tidak boleh digunakan untuk tujuan komersial. Jika ada pertanyaan atau pendapat, Anda dapat menghubungi saya di gungozb@gmail.com.
@@ -25,7 +25,7 @@ description: Diagnosis dan perbaikan sensor efek Hall (Toshiba TCS40DLR, LA8) da
 ## 1. Pendahuluan
 Artikel ini membahas analisis dan cara perbaikan kerusakan sensor efek Hall yang terutama muncul saat beban panas tinggi pada laptop seri HP Victus 16 (khususnya varian s0 dan r0), dengan gejala khas seperti sistem tiba-tiba mati, layar hitam, perangkat keras macet, dan layar berkedip. Penyebab utama kerusakan ini adalah sensor efek Hall bawaan yang sebenarnya tidak cocok secara termal dengan desainnya, serta sebuah sekring pada jalur suplai yang mengalami degradasi termal akibat desain termal yang kurang baik. Alasan mengapa sensor bawaan menjadi tidak stabil secara termal akibat desain ini akan dijelaskan pada bagian-bagian berikutnya. Masalah terjadi ketika chip EC terpicu secara keliru oleh sensor efek Hall, sehingga sistem mengira layar laptop sedang ditutup lalu mematikan lampu latar keyboard dan layar. Karena rangkaian sensor yang bekerja tidak stabil di bawah tekanan termal terus memicu EC secara keliru, lampu latar layar dan keyboard menyala dan mati pada selang waktu acak atau berkedip.
 
-Sumber-sumber yang digunakan dalam dokumentasi ini dapat dilihat pada daftar pustaka di akhir dokumen. Sumber-sumber tersebut menyebutkan dua metode solusi utama; dokumentasi ini berfokus pada penerapan keduanya secara bersamaan, dan alasan mengapa keduanya diperlukan akan dijelaskan pada bagian berikutnya. Saya menerapkan sendiri semua langkah dalam dokumentasi ini pada komputer saya; perbaikannya belum terlalu lama, tetapi saya sudah tidak mengalami masalah apa pun. Saya membebani komputer dalam waktu lama dengan uji stres termal dan semuanya berjalan normal; saya dapat mengatakan bahwa masalahnya sudah teratasi.
+Sumber-sumber yang digunakan dalam dokumentasi ini dapat dilihat pada daftar pustaka di akhir dokumen. Sumber-sumber tersebut menyebutkan dua metode solusi utama; dokumentasi ini berfokus pada penerapan keduanya secara bersamaan, dan alasan mengapa keduanya diperlukan akan dijelaskan pada bagian berikutnya. Saya menerapkan sendiri semua langkah dalam dokumentasi ini pada komputer saya; perbaikan saya lakukan pada Mei 2026 dan hingga Desember 2026 saya masih tidak mengalami masalah apa pun. Saya membebani komputer dalam waktu lama dengan uji stres termal dan semuanya berjalan normal; saya dapat mengatakan bahwa masalahnya sudah teratasi.
 
 ---
 
