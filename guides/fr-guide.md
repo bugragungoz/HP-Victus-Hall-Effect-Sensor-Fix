@@ -7,7 +7,7 @@ description: Diagnostic et réparation du capteur à effet Hall (Toshiba TCS40DL
 ---
 <div align="center">
   <h1>HP Victus 16 : panne du capteur à effet Hall et solution</h1>
-  <p><b>Buğra Güngöz</b><br><i>EEE</i></p>
+  <p><b>Buğra Güngöz</b><br><i>EEE</i><br><small>Première publication : 21 mai 2026 · Dernière mise à jour : décembre 2026</small></p>
 </div>
 
 **Utilisation :** peut être cité à condition d'en mentionner la source ; toute utilisation commerciale est interdite. Pour toute question ou remarque, vous pouvez me joindre à l'adresse gungozb@gmail.com.
@@ -25,7 +25,7 @@ description: Diagnostic et réparation du capteur à effet Hall (Toshiba TCS40DL
 ## 1. Introduction
 Cet article présente l'analyse et la méthode de réparation de la panne du capteur à effet Hall, qui se manifeste surtout sous forte charge thermique sur les ordinateurs portables HP Victus 16 (en particulier les variantes s0 et r0) par des symptômes typiques : extinction soudaine du système, écran noir, blocage matériel et écran qui clignote. La cause profonde de la panne est que le capteur à effet Hall d'origine est en réalité thermiquement inadapté à la conception, et qu'un fusible situé sur la ligne d'alimentation se dégrade sous l'effet de la chaleur en raison d'une conception thermique défaillante. Les raisons pour lesquelles le capteur d'origine devient thermiquement instable à cause de cette conception sont détaillées dans les sections suivantes. Le problème survient lorsque le circuit EC, déclenché à tort à cause du capteur à effet Hall, considère que l'écran est rabattu et coupe le rétroéclairage du clavier et de l'écran. Comme le circuit du capteur, instable sous contrainte thermique, déclenche sans cesse l'EC à tort, le rétroéclairage de l'écran et du clavier s'allume et s'éteint à intervalles aléatoires ou scintille.
 
-Les sources utilisées dans cette documentation figurent dans la bibliographie à la fin du document. Ces sources décrivent deux méthodes de réparation principales ; cette documentation se concentre sur l'application conjointe des deux et explique dans les sections suivantes pourquoi toutes deux sont nécessaires. J'ai appliqué moi-même les opérations décrites ici sur mon propre ordinateur ; la réparation est encore récente, mais je n'ai plus aucun problème. J'ai longuement sollicité l'ordinateur avec des tests de charge thermique et tout fonctionne normalement ; je peux dire que le problème est résolu.
+Les sources utilisées dans cette documentation figurent dans la bibliographie à la fin du document. Ces sources décrivent deux méthodes de réparation principales ; cette documentation se concentre sur l'application conjointe des deux et explique dans les sections suivantes pourquoi toutes deux sont nécessaires. J'ai appliqué moi-même les opérations décrites ici sur mon propre ordinateur ; j'ai effectué la réparation en mai 2026 et, en décembre 2026, je n'ai toujours aucun problème. J'ai longuement sollicité l'ordinateur avec des tests de charge thermique et tout fonctionne normalement ; je peux dire que le problème est résolu.
 
 ---
 

@@ -230,6 +230,7 @@ h2:hover .anchor, h3:hover .anchor, .anchor:focus-visible { opacity: 1; }
 .doc div[align="center"] i { font-style: normal; }
 .doc div[align="center"] br { display: none; }
 .doc div[align="center"] i::before { content: "/"; margin: 0 .5rem; color: var(--line-strong); }
+.doc div[align="center"] small { display: block; margin-top: .3rem; font-size: inherit; }
 
 /* ---------------- boxes ---------------- */
 .notice, .summary, .checklist, .flow, .support {
@@ -358,6 +359,7 @@ h2:hover .anchor, h3:hover .anchor, .anchor:focus-visible { opacity: 1; }
 .is-landing .doc h1 { max-width: 20ch; }
 @media (min-width: 700px) { .is-landing .doc h1 { font-size: 3.1rem; } }
 .is-landing .doc h1 + p { font-size: 1.12rem; color: var(--muted); max-width: 54ch; margin-bottom: 2.2rem; }
+.is-landing .doc .status-line { font: .8rem/1.7 var(--mono); color: var(--muted); margin: -1rem 0 2.2rem; }
 .is-landing .doc h2 { font: 500 .74rem var(--mono); text-transform: uppercase; letter-spacing: .08em; color: var(--muted); border-top: 0; padding-top: 0; margin: 3rem 0 .9rem; }
 
 .doc ul.doc-links { list-style: none; padding: 0; margin: 0; display: grid; gap: .5rem; }

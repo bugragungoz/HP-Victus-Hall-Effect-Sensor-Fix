@@ -7,7 +7,7 @@ description: Diagnose und Reparatur des Hall-Sensors (Toshiba TCS40DLR, LA8) und
 ---
 <div align="center">
   <h1>HP Victus 16: Defekt des Hall-Sensors und Lösung</h1>
-  <p><b>Buğra Güngöz</b><br><i>EEE</i></p>
+  <p><b>Buğra Güngöz</b><br><i>EEE</i><br><small>Erstveröffentlichung: 21. Mai 2026 · Letzte Aktualisierung: Dezember 2026</small></p>
 </div>
 
 **Nutzung:** Darf mit Quellenangabe zitiert werden; eine kommerzielle Nutzung ist nicht gestattet. Bei Fragen oder Anmerkungen erreichen Sie mich unter gungozb@gmail.com.
@@ -25,7 +25,7 @@ description: Diagnose und Reparatur des Hall-Sensors (Toshiba TCS40DLR, LA8) und
 ## 1. Einleitung
 Dieser Artikel behandelt die Analyse und die Lösung des Hall-Sensor-Defekts, der sich bei Laptops der Serie HP Victus 16 (insbesondere den Varianten s0 und r0) vor allem unter hoher thermischer Last mit typischen Symptomen wie plötzlichem Abschalten, schwarzem Bildschirm, Hängern und flackerndem Bildschirm zeigt. Die eigentliche Ursache des Defekts ist, dass der originale Hall-Sensor thermisch nicht zum Design passt und dass eine Sicherung in der Versorgungsleitung aufgrund eines fehlerhaften thermischen Designs durch Hitze degradiert. Warum der originale Sensor wegen dieses fehlerhaften Designs thermisch instabil wird, wird in den folgenden Abschnitten erklärt. Das Problem entsteht dadurch, dass der EC-Chip wegen des Hall-Sensors fälschlich ausgelöst wird: Das System nimmt an, dass der Deckel geschlossen ist, und schaltet Tastatur- und Bildschirmbeleuchtung ab. Da die unter thermischem Stress instabil arbeitende Sensorschaltung den EC ständig fehlerhaft auslöst, gehen Bildschirm- und Tastaturbeleuchtung in zufälligen Abständen an und aus oder flackern.
 
-Die in dieser Dokumentation verwendeten Quellen finden Sie im Literaturverzeichnis am Ende. In den Quellen werden zwei grundlegende Lösungswege beschrieben; diese Dokumentation konzentriert sich darauf, beide gemeinsam anzuwenden, und erklärt in den folgenden Abschnitten, warum beide notwendig sind. Ich habe die hier beschriebenen Schritte selbst an meinem eigenen Computer durchgeführt; die Reparatur ist noch nicht sehr lange her, aber ich habe keinerlei Probleme mehr. Ich habe den Computer lange mit thermischen Belastungstests beansprucht, alles funktioniert normal; ich kann sagen, dass das Problem gelöst ist.
+Die in dieser Dokumentation verwendeten Quellen finden Sie im Literaturverzeichnis am Ende. In den Quellen werden zwei grundlegende Lösungswege beschrieben; diese Dokumentation konzentriert sich darauf, beide gemeinsam anzuwenden, und erklärt in den folgenden Abschnitten, warum beide notwendig sind. Ich habe die hier beschriebenen Schritte selbst an meinem eigenen Computer durchgeführt; die Reparatur habe ich im Mai 2026 durchgeführt, und Stand Dezember 2026 habe ich weiterhin keinerlei Probleme. Ich habe den Computer lange mit thermischen Belastungstests beansprucht, alles funktioniert normal; ich kann sagen, dass das Problem gelöst ist.
 
 ---
 
