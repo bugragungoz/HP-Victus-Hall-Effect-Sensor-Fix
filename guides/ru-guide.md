@@ -183,4 +183,4 @@ description: "HP Victus 16: мерцание экрана или подсвет�
 
 **[Нажмите здесь, чтобы открыть папку Google Drive](https://drive.google.com/drive/folders/1yIsKV0Ez4vL3xuzYP01oauqGa7uJhQD5?usp=sharing)**
 
-## **Bugra**
+## **Buğra**
