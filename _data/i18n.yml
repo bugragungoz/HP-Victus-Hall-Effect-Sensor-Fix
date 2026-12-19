@@ -25,8 +25,6 @@ en:
     cause: The FU6 fuse on the Hall sensor's 3.3 V supply degrades with heat and its resistance rises; the original Toshiba TCS40DLR (LA8) sensor is also rated only up to 85 °C.
     fix_k: Fix
     fix: If the original sensor is intact, intervening on FU6 alone (new fuse, 0 Ω resistor or solder bridge) will most likely be enough. For a permanent fix I recommend replacing the sensor with an Allegro A1126; in that case the FU6 intervention is mandatory.
-    level_k: Level
-    level: 'Advanced: SMD soldering, schematic reading and multimeter measurements. FU6 requires removing the heatsink; replacing the sensor also requires removing the motherboard.'
   diagram:
     title: Supply path of the Hall sensor
     mb: Motherboard
@@ -92,8 +90,6 @@ tr:
     cause: Hall sensörün 3.3 V besleme hattındaki FU6 sigortası ısıdan bozularak direnç kazanıyor; orijinal Toshiba TCS40DLR (LA8) sensör de en fazla 85 °C için tasarlanmış.
     fix_k: Çözüm
     fix: Orijinal sensör sağlamsa yalnızca FU6 müdahalesi (yeni sigorta, 0 Ω direnç veya lehim köprüsü) büyük ihtimalle yeterli. Kalıcı çözüm için önerim sensörün Allegro A1126 ile değiştirilmesi; bu durumda FU6 müdahalesi zorunlu.
-    level_k: Seviye
-    level: 'İleri: SMD lehimleme, şematik okuma ve multimetre ile ölçüm. FU6 için soğutucunun, sensör değişimi için ayrıca anakartın sökülmesi gerekiyor.'
   diagram:
     title: Hall sensörün besleme yolu
     mb: Anakart
@@ -159,8 +155,6 @@ de:
     cause: Die Sicherung FU6 in der 3,3-V-Versorgung des Hall-Sensors altert durch Hitze und ihr Widerstand steigt; der originale Toshiba TCS40DLR (LA8) ist außerdem nur bis 85 °C spezifiziert.
     fix_k: Lösung
     fix: Ist der Originalsensor intakt, reicht der alleinige Eingriff an FU6 (neue Sicherung, 0-Ω-Widerstand oder Lötbrücke) höchstwahrscheinlich aus. Für eine dauerhafte Lösung empfehle ich den Tausch des Sensors gegen einen Allegro A1126; in diesem Fall ist der Eingriff an FU6 zwingend.
-    level_k: Niveau
-    level: 'Fortgeschritten: SMD-Löten, Schaltplanlesen und Messungen mit dem Multimeter. Für FU6 muss der Kühlkörper ausgebaut werden, für den Sensortausch zusätzlich die Hauptplatine.'
   diagram:
     title: Versorgungspfad des Hall-Sensors
     mb: Hauptplatine
@@ -226,8 +220,6 @@ fr:
     cause: Le fusible FU6 sur l'alimentation 3,3 V du capteur Hall se dégrade avec la chaleur et sa résistance augmente ; le capteur Toshiba TCS40DLR (LA8) d'origine n'est de plus spécifié que jusqu'à 85 °C.
     fix_k: Solution
     fix: Si le capteur d'origine est intact, une intervention sur FU6 seule (fusible neuf, résistance de 0 Ω ou pont de soudure) suffira très probablement. Pour une solution durable, je recommande de remplacer le capteur par un Allegro A1126 ; dans ce cas, l'intervention sur FU6 est obligatoire.
-    level_k: Niveau
-    level: 'Avancé : soudure CMS, lecture de schémas et mesures au multimètre. FU6 nécessite de démonter le dissipateur ; le remplacement du capteur nécessite aussi de démonter la carte mère.'
   diagram:
     title: Chemin d'alimentation du capteur Hall
     mb: Carte mère
@@ -293,8 +285,6 @@ es:
     cause: El fusible FU6 de la alimentación de 3,3 V del sensor Hall se degrada con el calor y su resistencia aumenta; además, el sensor Toshiba TCS40DLR (LA8) original solo está especificado hasta 85 °C.
     fix_k: Solución
     fix: Si el sensor original está en buen estado, intervenir solo en FU6 (fusible nuevo, resistencia de 0 Ω o puente de soldadura) probablemente bastará. Para una solución permanente recomiendo sustituir el sensor por un Allegro A1126; en ese caso, la intervención en FU6 es obligatoria.
-    level_k: Nivel
-    level: 'Avanzado: soldadura SMD, lectura de esquemas y medidas con multímetro. Para FU6 hay que desmontar el disipador; para cambiar el sensor, también la placa base.'
   diagram:
     title: Ruta de alimentación del sensor Hall
     mb: Placa base
@@ -360,8 +350,6 @@ id:
     cause: Sekring FU6 pada jalur suplai 3,3 V sensor Hall menurun kualitasnya akibat panas dan resistansinya naik; sensor Toshiba TCS40DLR (LA8) bawaan juga hanya dirancang hingga 85 °C.
     fix_k: Solusi
     fix: Jika sensor asli masih baik, intervensi pada FU6 saja (sekring baru, resistor 0 Ω, atau jembatan solder) kemungkinan besar sudah cukup. Untuk solusi permanen, saya menyarankan mengganti sensor dengan Allegro A1126; dalam hal ini intervensi pada FU6 wajib dilakukan.
-    level_k: Tingkat
-    level: 'Lanjutan: menyolder SMD, membaca skematik, dan pengukuran dengan multimeter. Untuk FU6 heatsink harus dilepas; untuk mengganti sensor, motherboard juga harus dilepas.'
   diagram:
     title: Jalur suplai sensor Hall
     mb: Motherboard
@@ -423,8 +411,6 @@ it:
     cause: Il fusibile FU6 sull'alimentazione a 3,3 V del sensore Hall si degrada con il calore e la sua resistenza aumenta; inoltre il sensore originale Toshiba TCS40DLR (LA8) è specificato solo fino a 85 °C.
     fix_k: Soluzione
     fix: Se il sensore originale è integro, il solo intervento su FU6 (nuovo fusibile, resistore da 0 Ω o ponte di stagno) basterà molto probabilmente. Per una soluzione definitiva consiglio di sostituire il sensore con un Allegro A1126; in tal caso l'intervento su FU6 è obbligatorio.
-    level_k: Livello
-    level: 'Avanzato: saldatura SMD, lettura di schemi e misure con il multimetro. Per FU6 bisogna smontare il dissipatore; per sostituire il sensore anche la scheda madre.'
   diagram:
     title: Percorso di alimentazione del sensore Hall
     mb: Scheda madre
@@ -490,8 +476,6 @@ pl:
     cause: Bezpiecznik FU6 na zasilaniu 3,3 V czujnika Halla degraduje się pod wpływem temperatury i rośnie jego rezystancja; dodatkowo oryginalny czujnik Toshiba TCS40DLR (LA8) jest przewidziany tylko do 85 °C.
     fix_k: Naprawa
     fix: Jeśli oryginalny czujnik jest sprawny, sama interwencja przy FU6 (nowy bezpiecznik, rezystor 0 Ω lub mostek lutowniczy) najprawdopodobniej wystarczy. Jako trwałe rozwiązanie zalecam wymianę czujnika na Allegro A1126; wtedy interwencja przy FU6 jest konieczna.
-    level_k: Poziom
-    level: 'Zaawansowany: lutowanie SMD, czytanie schematów i pomiary multimetrem. Do FU6 trzeba zdjąć radiator, a do wymiany czujnika także wyjąć płytę główną.'
   diagram:
     title: Ścieżka zasilania czujnika Halla
     mb: Płyta główna
@@ -557,8 +541,6 @@ ru:
     cause: Предохранитель FU6 в цепи питания 3,3 В датчика Холла деградирует от нагрева, и его сопротивление растёт; кроме того, штатный датчик Toshiba TCS40DLR (LA8) рассчитан только до 85 °C.
     fix_k: Решение
     fix: Если оригинальный датчик исправен, вмешательства только в FU6 (новый предохранитель, резистор 0 Ом или перемычка из припоя), скорее всего, будет достаточно. Для постоянного решения я рекомендую заменить датчик на Allegro A1126; в этом случае вмешательство в FU6 обязательно.
-    level_k: Уровень
-    level: 'Продвинутый: пайка SMD, чтение схем и измерения мультиметром. Для FU6 нужно снять радиатор, для замены датчика — ещё и материнскую плату.'
   diagram:
     title: Цепь питания датчика Холла
     mb: Материнская плата
@@ -624,8 +606,6 @@ ko:
     cause: 홀 센서 3.3 V 전원 라인의 FU6 퓨즈가 열로 열화되어 저항이 증가합니다. 또한 원래 센서인 Toshiba TCS40DLR(LA8)은 최대 85 °C까지만 보장됩니다.
     fix_k: 해결
     fix: 원래 센서가 정상이라면 FU6만 조치해도(새 퓨즈, 0 Ω 저항 또는 납땜 브리지) 충분할 가능성이 높습니다. 영구적인 해결을 위해서는 센서를 Allegro A1126으로 교체할 것을 권장하며, 이 경우 FU6 조치는 필수입니다.
-    level_k: 난이도
-    level: '고급: SMD 납땜, 회로도 판독, 멀티미터 측정이 필요합니다. FU6 작업에는 히트싱크 분리가, 센서 교체에는 메인보드 분리도 필요합니다.'
   diagram:
     title: 홀 센서 전원 경로
     mb: 메인보드
