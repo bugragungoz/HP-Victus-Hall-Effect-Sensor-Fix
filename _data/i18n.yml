@@ -14,8 +14,8 @@ en:
   read_guide: Read the guide
   other_langs: Other languages
   support:
-    title: Support this guide
-    text: If the guide helped you fix your laptop, a star on GitHub helps other Victus owners find it.
+    title: If the guide helps you
+    text: A star on GitHub helps other Victus owners find it.
     cta: Star on GitHub
   summary:
     title: At a glance
@@ -79,8 +79,8 @@ tr:
   read_guide: Rehberi oku
   other_langs: Diğer diller
   support:
-    title: Rehbere destek olun
-    text: Rehber işinize yaradıysa GitHub'da yıldız vererek başka Victus kullanıcılarının da bulmasına yardımcı olabilirsiniz.
+    title: Rehber işinize yararsa
+    text: GitHub'da yıldız vererek başka Victus kullanıcılarının da bulmasına yardımcı olabilirsiniz.
     cta: GitHub'da yıldız ver
   summary:
     title: Kısaca
@@ -144,8 +144,8 @@ de:
   read_guide: Anleitung lesen
   other_langs: Weitere Sprachen
   support:
-    title: Unterstütze die Anleitung
-    text: Wenn dir die Anleitung geholfen hat, hilft ein Stern auf GitHub anderen Victus-Besitzern, sie zu finden.
+    title: Wenn dir die Anleitung hilft
+    text: Ein Stern auf GitHub hilft anderen Victus-Besitzern, sie zu finden.
     cta: Stern auf GitHub vergeben
   summary:
     title: Auf einen Blick
@@ -209,8 +209,8 @@ fr:
   read_guide: Lire le guide
   other_langs: Autres langues
   support:
-    title: Soutenez ce guide
-    text: Si ce guide vous a aidé à réparer votre ordinateur, une étoile sur GitHub aide d'autres propriétaires de Victus à le trouver.
+    title: Si ce guide vous aide
+    text: Une étoile sur GitHub aide d'autres propriétaires de Victus à le trouver.
     cta: Mettre une étoile sur GitHub
   summary:
     title: En bref
@@ -274,8 +274,8 @@ es:
   read_guide: Leer la guía
   other_langs: Otros idiomas
   support:
-    title: Apoya esta guía
-    text: Si la guía te ha ayudado a reparar tu portátil, una estrella en GitHub ayuda a que otros usuarios de Victus la encuentren.
+    title: Si la guía te sirve
+    text: Una estrella en GitHub ayuda a que otros usuarios de Victus la encuentren.
     cta: Dar una estrella en GitHub
   summary:
     title: En resumen
@@ -339,8 +339,8 @@ id:
   read_guide: Baca panduan
   other_langs: Bahasa lain
   support:
-    title: Dukung panduan ini
-    text: Jika panduan ini membantu memperbaiki laptop Anda, beri bintang di GitHub agar pemilik Victus lain lebih mudah menemukannya.
+    title: Jika panduan ini membantu
+    text: Beri bintang di GitHub agar pemilik Victus lain lebih mudah menemukannya.
     cta: Beri bintang di GitHub
   summary:
     title: Ringkasan
@@ -450,8 +450,8 @@ it:
     - Se hai smontato il dissipatore, rinnova la pasta termica e stringi le viti nell'ordine indicato.
     - Se non sei sicuro di un passaggio, fermati e fatti aiutare da qualcuno con esperienza.
   support:
-    title: Sostieni la guida
-    text: Se la guida ti ha aiutato a riparare il portatile, una stella su GitHub aiuta altri possessori di Victus a trovarla.
+    title: Se la guida ti è utile
+    text: Una stella su GitHub aiuta altri possessori di Victus a trovarla.
     cta: Metti una stella su GitHub
 pl:
   brand: Poradnik czujnika Halla Victus 16
@@ -515,8 +515,8 @@ pl:
     - Jeśli zdejmowałeś radiator, wymień pastę termoprzewodzącą i dokręć śruby w podanej kolejności.
     - Jeśli nie masz pewności co do któregoś kroku, przerwij i poproś o pomoc kogoś doświadczonego.
   support:
-    title: Wesprzyj poradnik
-    text: Jeśli poradnik pomógł Ci naprawić laptopa, gwiazdka na GitHubie pomoże innym właścicielom Victusa go znaleźć.
+    title: Jeśli poradnik Ci pomoże
+    text: Gwiazdka na GitHubie pomoże innym właścicielom Victusa go znaleźć.
     cta: Daj gwiazdkę na GitHubie
 ru:
   brand: Руководство по датчику Холла Victus 16
@@ -580,8 +580,8 @@ ru:
     - Если снимали радиатор, замените термопасту и затяните винты в указанном порядке.
     - Если не уверены в каком-либо шаге, остановитесь и обратитесь к опытному специалисту.
   support:
-    title: Поддержите руководство
-    text: 'Если руководство помогло починить ноутбук, поставьте звезду на GitHub: так другие владельцы Victus быстрее его найдут.'
+    title: Если руководство поможет
+    text: 'Поставьте звезду на GitHub: так другие владельцы Victus быстрее его найдут.'
     cta: Поставить звезду на GitHub
 ko:
   brand: Victus 16 홀 센서 가이드
@@ -645,6 +645,6 @@ ko:
     - 히트싱크를 분리했다면 서멀 페이스트를 새로 바르고 지정된 순서대로 나사를 조입니다.
     - 어떤 단계가 확실하지 않다면 작업을 멈추고 경험자의 도움을 받으십시오.
   support:
-    title: 이 가이드를 응원해 주세요
-    text: 이 가이드로 노트북을 고치셨다면 GitHub에서 스타를 눌러 주세요. 다른 Victus 사용자들이 더 쉽게 찾을 수 있습니다.
+    title: 이 가이드가 도움이 된다면
+    text: GitHub에서 스타를 눌러 주세요. 다른 Victus 사용자들이 더 쉽게 찾을 수 있습니다.
     cta: GitHub에서 스타 주기
