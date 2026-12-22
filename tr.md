@@ -1,5 +1,6 @@
 ---
 layout: default
+support_aside: true
 title: HP Victus 16 Hall Effect Sensor Fix (TR)
 lang: tr
 description: HP Victus 16 laptoplarda hall effect sensör ve FU6 sigorta arızasının teşhis ve çözümüne dair teknik dokümantasyon.

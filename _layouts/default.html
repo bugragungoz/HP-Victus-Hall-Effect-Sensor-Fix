@@ -108,12 +108,19 @@
   {%- capture s_intro -%}{% include guide-intro.html %}{%- endcapture -%}
   {%- capture s_diagram -%}{% include supply-diagram.html %}{%- endcapture -%}
   {%- capture s_variant -%}{% include variant-note.html %}{%- endcapture -%}
-  {%- capture s_check -%}{% include repair-checklist.html %}{% include support.html %}{%- endcapture -%}
+  {%- capture s_check -%}{% include repair-checklist.html %}{%- endcapture -%}
+  {%- comment -%} Star box: at the top of every guide (right under the title block) and in a side column on the landing pages. {%- endcomment -%}
+  {%- assign page_content = content -%}
+  {%- if is_guide -%}
+    {%- capture s_support_top -%}</div>
+{% include support.html variant="top" %}{%- endcapture -%}
+    {%- assign page_content = content | replace_first: '</div>', s_support_top -%}
+  {%- endif -%}
   {%- capture s_summary -%}{% include summary.html %}{%- endcapture -%}
   {%- capture s_langs -%}{% include lang-links.html %}{%- endcapture -%}
-  {%- assign body = content | replace: '<!-- slot:intro -->', s_intro | replace: '<!-- slot:diagram -->', s_diagram | replace: '<!-- slot:variant -->', s_variant | replace: '<!-- slot:checklist -->', s_check | replace: '<!-- slot:summary -->', s_summary | replace: '<!-- slot:langs -->', s_langs %}
+  {%- assign body = page_content | replace: '<!-- slot:intro -->', s_intro | replace: '<!-- slot:diagram -->', s_diagram | replace: '<!-- slot:variant -->', s_variant | replace: '<!-- slot:checklist -->', s_check | replace: '<!-- slot:summary -->', s_summary | replace: '<!-- slot:langs -->', s_langs %}
 
-  <div class="shell">
+  <div class="shell{% if page.support_aside %} shell--side{% endif %}">
     {%- if is_guide %}
     <aside class="toc-wrap">
       <details class="toc" hidden>
@@ -125,6 +132,11 @@
     <main id="content" class="doc">
       {{ body }}
     </main>
+    {%- if page.support_aside %}
+    <div class="side-wrap">
+      {% include support.html variant="side" %}
+    </div>
+    {%- endif %}
   </div>
 
   <footer class="site-foot">

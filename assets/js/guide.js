@@ -45,7 +45,7 @@
     var first = doc.firstElementChild;
     if (first && first.querySelector("h1")) {
       var n = first.nextElementSibling, items = [], hr = null;
-      while (n) { if (n.tagName === "HR") { hr = n; break; } items.push(n); n = n.nextElementSibling; }
+      while (n) { if (n.tagName === "HR") { hr = n; break; } if (!n.classList.contains("support")) items.push(n); n = n.nextElementSibling; }
       if (hr && items.length) {
         var box = document.createElement("section");
         box.className = "notice";
