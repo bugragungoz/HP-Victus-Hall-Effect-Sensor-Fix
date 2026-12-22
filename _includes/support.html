@@ -1,5 +1,5 @@
 {%- assign t = site.data.i18n[page.lang] | default: site.data.i18n.en -%}
-<aside class="support" aria-label="{{ t.support.title }}">
+<aside class="support{% if include.variant %} support--{{ include.variant }}{% endif %}" aria-label="{{ t.support.title }}">
   <div class="support__text">
     <p class="box-title">{{ t.support.title }}</p>
     <p>{{ t.support.text }}</p>
