@@ -12,7 +12,7 @@ The guide covers the cause (an 85 °C-rated Toshiba TCS40DLR sensor and a therma
 
 ## Warning
 
-This is a board-level repair. It requires removing the motherboard and the heatsink, SMD soldering (by iron or hot air) and a few live voltage measurements with a multimeter. If you have not done this kind of work before, practise on scrap boards first or have it done by someone experienced.
+This is a board-level repair. It requires removing the heatsink, SMD soldering (by iron or hot air) and a few live voltage measurements with a multimeter. The motherboard only has to come out if you are also replacing the sensor; for the FU6 fuse alone, lifting the heatsink is enough. If you have not done this kind of work before, practise on scrap boards first or have it done by someone experienced.
 
 - Disconnect the charger and the battery connector before any disassembly or soldering.
 - A slipping probe during a live measurement can short neighbouring pins and damage the board.
